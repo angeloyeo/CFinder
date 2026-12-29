@@ -6,6 +6,17 @@ const personKey = (course, person) => [course.university, person.name].join(" ·
 const linked = courses.filter(course => !course.historical);
 const publicMaterials = linked.flatMap(course => course.materials ?? []);
 const universityNames = {
+  "Chosun University": "조선대학교 조선대",
+  "Gyeongsang National University": "경상국립대학교 경상국립대 경상대",
+  "Hankyong National University": "한경국립대학교 한경대",
+  "Korea National University of Transportation": "한국교통대학교 교통대",
+  "Kunsan National University": "국립군산대학교 군산대",
+  "Kyungpook National University": "경북대학교 경북대",
+  "Mokpo National Maritime University": "목포해양대학교 목포해양대",
+  "Pukyong National University": "국립부경대학교 부경대",
+  "Sogang University": "서강대학교 서강대",
+  "Sungkyunkwan University": "성균관대학교 성균관대",
+  "Seoil University": "서일대학교 서일대",
   "Anyang University": "안양대학교",
   "Chung-Ang University": "중앙대학교",
   "Chungnam National University": "충남대학교",
