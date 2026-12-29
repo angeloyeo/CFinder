@@ -1,32 +1,49 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CFinder | 국내 MATLAB 수업</title>
+  <title>CFinder · Course discovery</title>
   <link rel="stylesheet" href="style.css">
   <script src="courses.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="./">CFinder</a>
-    <h1>국내 MATLAB 수업</h1>
-    <p>대학별 수업과 MATLAB 활용 사례를 찾아보세요.</p>
-  </div>
-</header>
-<main class="wrap">
-  <form role="search">
-    <label>검색<input id="query" type="search" placeholder="과목명, 대학, 활용 사례"></label>
-    <label>대학<select id="university"><option value="">전체 대학</option></select></label>
-    <label>분야<select id="topic"><option value="">전체 분야</option></select></label>
-  </form>
-  <p class="notice">초기 목록은 KOCW 검색에서 확인한 과거 수업입니다. KOCW는 2026년 12월 30일 서비스를 종료합니다. <a href="https://www.kocw.net/home/notice/noticeView.do?nt=1&amp;noticeId=15032">종료 공지</a></p>
-  <p id="count" role="status"></p>
-  <section id="results" aria-label="수업 목록"></section>
-  <noscript>수업 목록을 표시하려면 JavaScript를 켜 주세요.</noscript>
-</main>
-<footer class="wrap"><a href="https://github.com/angeloyeo/CFinder/issues">자료 제보 및 수정 요청</a></footer>
+<div class="shell">
+  <header>
+    <a class="brand" href="./"><span aria-hidden="true">C</span> CFinder</a>
+    <nav aria-label="Main navigation"><a href="#catalog">Courses</a><a href="#about">How it works</a></nav>
+    <a class="feedback" href="https://github.com/angeloyeo/CFinder/issues">Suggest a course</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Find courses that use<br>MATLAB or Simulink.</h1>
+        <p>Explore syllabi, open courses, and teaching materials from universities in South Korea.</p>
+      </div>
+      <dl class="summary">
+        <div><dt>Resources</dt><dd id="total">—</dd></div>
+        <div><dt>Universities</dt><dd id="institutions">—</dd></div>
+      </dl>
+    </section>
+    <section class="workspace" id="catalog" aria-labelledby="catalog-title">
+      <div class="view-bar"><h2 id="catalog-title">Course catalog</h2><button type="reset" form="filters">Reset filters</button></div>
+      <form id="filters" role="search">
+        <label>Search<input id="query" type="search" placeholder="Title, university, or keyword"></label>
+        <label>University<select id="university"><option value="">All universities</option></select></label>
+        <label>Subject<select id="topic"><option value="">All subjects</option></select></label>
+        <label>Product<select id="product"><option value="">All products</option></select></label>
+        <label>Source type<select id="source"><option value="">All source types</option></select></label>
+      </form>
+      <p id="count" role="status"></p>
+      <div id="results"></div>
+      <noscript>Enable JavaScript to browse the course catalog.</noscript>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">How CFinder works</h2>
+      <p>Every entry links to a source that describes how the course or teaching resource uses MATLAB or Simulink. The source page may require sign-in to enroll or access files.</p>
+    </section>
+  </main>
+</div>
 </body>
 </html>

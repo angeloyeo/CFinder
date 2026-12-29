@@ -1,51 +1,67 @@
+const form = document.querySelector("#filters");
 const query = document.querySelector("#query");
-const university = document.querySelector("#university");
-const topic = document.querySelector("#topic");
 const results = document.querySelector("#results");
 const count = document.querySelector("#count");
 
-function addOptions(select, key) {
-  const values = [...new Set(courses.map(course => course[key]))];
-  values.sort((first, second) => first.localeCompare(second, "ko"));
-  values.forEach(value => select.add(new Option(value, value)));
-}
+const filters = [
+  ["university", course => [course.university]],
+  ["topic", course => [course.topic]],
+  ["product", course => course.products],
+  ["source", course => [course.source]]
+].map(([id, values]) => {
+  const select = document.querySelector("#" + id);
+  const options = [...new Set(courses.flatMap(values))].sort((first, second) => first.localeCompare(second, "en"));
+  options.forEach(value => select.add(new Option(value, value)));
+  return { select, values };
+});
 
-function element(tag, text) {
+function element(tag, text, className) {
   const node = document.createElement(tag);
   node.textContent = text;
+  if (className) node.className = className;
   return node;
 }
 
-function courseCard(course) {
-  const card = element("article", "");
-  const source = element("a", course.url ? (course.source ?? "원본 자료") : "KOCW 기록");
-  source.href = course.url ?? ("https://www.kocw.net/home/cview.do?cid=" + encodeURIComponent(course.id));
-  card.append(
-    element("small", [course.university, course.year, course.topic].filter(Boolean).join(" · ")),
-    element("h2", course.title),
-    element("blockquote", course.evidence),
-    source
+function courseRow(course) {
+  const article = element("article", "", "course");
+  const title = element("a", course.title);
+  title.href = course.url;
+  const heading = element("h3", "");
+  heading.append(title);
+  const original = element("p", course.originalTitle, "original");
+  if (/[가-힣]/.test(course.originalTitle)) original.lang = "ko";
+  const tags = element("div", "", "tags");
+  tags.append(...[...course.products, course.source].map(tag => element("span", tag)));
+  article.append(
+    element("p", [course.university, course.topic, course.year].filter(Boolean).join(" · "), "meta"),
+    heading,
+    original,
+    element("p", course.evidence, "evidence"),
+    tags
   );
-  return card;
+  return article;
 }
 
 function render() {
   const terms = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const matches = courses.filter(course => {
-    const text = [course.title, course.university, course.topic, course.year, course.evidence, "MATLAB 매트랩"].join(" ").toLowerCase();
-    return (!university.value || course.university === university.value) &&
-      (!topic.value || course.topic === topic.value) &&
-      terms.every(term => text.includes(term));
+    const termsInCourse = [course.title, course.originalTitle, course.university, course.topic,
+      course.year, course.evidence, course.source, ...course.products,
+      course.products.includes("MATLAB") ? "매트랩" : "",
+      course.products.includes("Simulink") ? "시뮬링크" : ""
+    ].join(" ").toLowerCase();
+    return filters.every(({ select, values }) => !select.value || values(course).includes(select.value)) &&
+      terms.every(term => termsInCourse.includes(term));
   });
-  matches.sort((first, second) => (second.year ?? 0) - (first.year ?? 0));
-  count.textContent = matches.length ? `수업 ${matches.length}개` : "검색 조건에 맞는 수업이 없습니다.";
-  results.replaceChildren(...matches.map(courseCard));
+  count.textContent = matches.length
+    ? `${matches.length} of ${courses.length} resources`
+    : "No resources match. Try another search or reset the filters.";
+  results.replaceChildren(...matches.map(courseRow));
 }
 
-addOptions(university, "university");
-addOptions(topic, "topic");
-query.addEventListener("input", render);
-university.addEventListener("change", render);
-topic.addEventListener("change", render);
-document.querySelector("form").addEventListener("submit", event => event.preventDefault());
+document.querySelector("#total").textContent = courses.length;
+document.querySelector("#institutions").textContent = new Set(courses.map(course => course.university)).size;
+form.addEventListener("input", render);
+form.addEventListener("submit", event => event.preventDefault());
+form.addEventListener("reset", () => queueMicrotask(render));
 render();
