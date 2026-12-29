@@ -99,7 +99,8 @@ function courseRow(course, materialType) {
   }
 
   const details = element("div", "", "details");
-  details.append(element("strong", course.university), element("span", [course.topic, course.year].filter(Boolean).join(" · ")));
+  const dateLabel = course.date?.length === 10 ? course.date : course.year;
+  details.append(element("strong", course.university), element("span", [course.topic, dateLabel].filter(Boolean).join(" · ")));
   if (course.syllabusLookup) details.append(link("Look up the term syllabus ↗", course.syllabusLookup));
   for (const person of instructorsOf(course)) {
     const name = [person.name, person.original].filter(Boolean).join(" / ");
@@ -111,6 +112,25 @@ function courseRow(course, materialType) {
   if (course.historical && course.url) details.append(link("Related open course ↗", course.url));
   row.append(preview, details);
   return row;
+}
+
+function courseDate(course) {
+  if (course.date) return course.date;
+  return String(course.year ?? "").match(/\b\d{4}\b/g)?.sort().at(-1) ?? "";
+}
+
+function sortCourses(matches, order) {
+  const byTitle = (a, b) => a.title.localeCompare(b.title, "en");
+  if (order === "title") return matches.sort(byTitle);
+  if (order === "seen_desc") {
+    return matches.sort((a, b) => (b.addedAt ?? "").localeCompare(a.addedAt ?? "") || byTitle(a, b));
+  }
+  return matches.sort((a, b) => {
+    const first = courseDate(a);
+    const second = courseDate(b);
+    if (!first || !second) return Number(Boolean(second)) - Number(Boolean(first)) || byTitle(a, b);
+    return (order === "date_asc" ? first.localeCompare(second) : second.localeCompare(first)) || byTitle(a, b);
+  });
 }
 
 function render() {
@@ -125,7 +145,7 @@ function render() {
   const terms = find("query").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const matches = inScope.filter(course => {
     const searchableText = [course.title, course.originalTitle, course.university, universityNames[course.university], course.topic,
-      course.year, course.evidence, course.source,
+      course.date, course.year, course.evidence, course.source,
       ...instructorsOf(course).flatMap(person => [person.name, person.original, person.section]),
       ...(course.materials ?? []).flatMap(item => [item.label, item.format, ...item.types]),
       ...course.products, course.products.includes("MATLAB") ? "매트랩" : "",
@@ -137,6 +157,7 @@ function render() {
       (!materialType || course.materials?.some(item => item.types.includes(materialType))) &&
       terms.every(term => searchableText.includes(term));
   });
+  sortCourses(matches, find("sort").value);
   find("count").textContent = `${matches.length} of ${inScope.length} ${scope === "archive" ? "records" : "resources"}`;
   find("archive-note").hidden = scope !== "archive";
   find("results").replaceChildren(...(matches.length ? matches.map(course => courseRow(course, materialType)) :
@@ -175,7 +196,7 @@ form.addEventListener("input", render);
 form.addEventListener("submit", event => event.preventDefault());
 form.addEventListener("reset", () => setTimeout(render, 0));
 const params = new URLSearchParams(location.search);
-for (const [id, key] of [["scope", "view"], ["material-type", "type"]]) {
+for (const [id, key] of [["scope", "view"], ["material-type", "type"], ["sort", "sort"]]) {
   const select = find(id);
   if ([...select.options].some(option => option.value === params.get(key))) select.value = params.get(key);
 }

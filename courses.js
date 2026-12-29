@@ -10,7 +10,8 @@ globalThis.courses = [
     "source": "Open course",
     "year": 2026,
     "evidence": "Students implement numerical analysis methods in MATLAB. K-Class lists free enrollment through February 28, 2027.",
-    "url": "https://k-class.korea.ac.kr/local/ubonline/view.php?id=98&lang=en"
+    "url": "https://k-class.korea.ac.kr/local/ubonline/view.php?id=98&lang=en",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Electronics with MATLAB",
@@ -29,7 +30,8 @@ globalThis.courses = [
       "original": "김광인",
       "profile": "https://eee.postech.ac.kr/faculty-research/professor/view.php?id=9255",
       "email": "kimkin@postech.ac.kr"
-    }
+    },
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Control Engineering Lab Materials",
@@ -102,7 +104,8 @@ globalThis.courses = [
         "format": "ZIP",
         "url": "https://www.koreatech.ac.kr/boardDownload.es?mid=a70602000000&bid=0073&list_no=40264&seq=2"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Control System Design and Laboratory",
@@ -115,7 +118,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "MCA621 uses MATLAB for dynamic modeling and Simulink for system analysis. Topics include root locus, frequency response, and PID design.",
-    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010200"
+    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010200",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Numerical Analysis and Practice",
@@ -127,7 +131,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "BSM510 uses MATLAB labs to solve equations and linear systems and to study numerical calculus and ordinary differential equations.",
-    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010200"
+    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010200",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Machine Learning for Handwritten Digit Recognition",
@@ -146,7 +151,8 @@ globalThis.courses = [
       "original": "최용호",
       "email": "yongho_choi@daegu.ac.kr",
       "profile": "https://sites.google.com/view/yh-choi/"
-    }
+    },
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Electric Vehicle Drive Control",
@@ -165,7 +171,8 @@ globalThis.courses = [
       "name": "이영일",
       "email": "yilee@seoultech.ac.kr",
       "profile": "https://eie.seoultech.ac.kr/intro/prof/?togo=list&menu=1143&profidx=02272"
-    }
+    },
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Next-Generation Satellite Communications",
@@ -183,7 +190,8 @@ globalThis.courses = [
       "name": "윤지중",
       "profile": "https://octolab.kau.ac.kr/about-2/",
       "email": "z.yoon@kau.ac.kr"
-    }
+    },
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Numerical Analysis — MATLAB Programming",
@@ -196,7 +204,8 @@ globalThis.courses = [
     "source": "Lecture materials",
     "year": 2015,
     "evidence": "The university's own course archive describes a lesson on writing MATLAB M-files for numerical methods.",
-    "url": "https://ocw.kookmin.ac.kr/post/2336"
+    "url": "https://ocw.kookmin.ac.kr/post/2336",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "MATLAB Fundamentals and Applications",
@@ -219,7 +228,8 @@ globalThis.courses = [
         "format": "PDF",
         "url": "https://www.yu.ac.kr/me/community/free-board.do?mode=fileDownload&articleNo=5554048&attachNo=300844"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Linear Algebra with MATLAB",
@@ -242,7 +252,8 @@ globalThis.courses = [
         "format": "ZIP",
         "url": "https://global.jj.ac.kr/civil/academic/archive.do?mode=download&articleNo=82954&attachNo=60955"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "MATLAB Programming and Practice",
@@ -257,7 +268,8 @@ globalThis.courses = [
     "url": "https://cn2.hongik.ac.kr/course/info.php?id=22023",
     "instructor": {
       "name": "정승환"
-    }
+    },
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Introduction to Numerical Analysis — Course Repository",
@@ -591,7 +603,8 @@ globalThis.courses = [
         "format": "M",
         "url": "https://raw.githubusercontent.com/anar-rzayev/Numerical-Algorithms/main/Matlab%20Codes/Differential%20Equations/Taylor_Hermite.m"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Basic Statistics and Machine Learning",
@@ -604,7 +617,8 @@ globalThis.courses = [
     "source": "Open course",
     "year": 2026,
     "evidence": "The K-MOOC course introduces MATLAB in week 1 and lists statistical analysis using MATLAB as a learning objective.",
-    "url": "https://www.kmooc.kr/view/course/detail/20833"
+    "url": "https://www.kmooc.kr/view/course/detail/20833",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Image Processing",
@@ -616,7 +630,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The department's ECR4003 description lists MATLAB and C among the languages used in image-processing experiments.",
-    "url": "https://electronic.hanyang.ac.kr/eng/education/3_1_2_4.php"
+    "url": "https://electronic.hanyang.ac.kr/eng/education/3_1_2_4.php",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Vehicle Control Lab Files",
@@ -650,7 +665,8 @@ globalThis.courses = [
         "format": "ZIP",
         "url": "https://www.yu.ac.kr/me/community/free-board.do?mode=fileDownload&articleNo=5578297&attachNo=300960"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Numerical Analysis Recitation Materials",
@@ -663,7 +679,8 @@ globalThis.courses = [
     "source": "Lecture materials",
     "year": 2010,
     "evidence": "The mechanical engineering course board identifies a recitation slide deck as MATLAB material for numerical analysis.",
-    "url": "https://me.cau.ac.kr/bbs/board.php?bo_table=sub5_4&wr_id=2901"
+    "url": "https://me.cau.ac.kr/bbs/board.php?bo_table=sub5_4&wr_id=2901",
+    "addedAt": "2026-12-29T13:19:07+09:00"
   },
   {
     "title": "Robot Manipulator and Underwater Robot Application",
@@ -680,7 +697,8 @@ globalThis.courses = [
       "name": "김진현",
       "email": "jinhyun@seoultech.ac.kr",
       "profile": "https://mech.seoultech.ac.kr/people/faculty/"
-    }
+    },
+    "addedAt": "2026-12-29T13:27:00+09:00"
   },
   {
     "title": "3D Motion Capture and Applications",
@@ -698,7 +716,8 @@ globalThis.courses = [
       "name": "박기원",
       "email": "kiwon@inu.ac.kr",
       "profile": "https://bio-robot.inu.ac.kr/profl/meca/1682/20181008/empView.do?haksaDeptCode=0000814"
-    }
+    },
+    "addedAt": "2026-12-29T13:27:00+09:00"
   },
   {
     "title": "Real-Time Motor Control and Laboratory",
@@ -711,7 +730,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "MCA664 uses MATLAB and Simulink to simulate control of servo motors, with lab work on DC motors and permanent-magnet synchronous motors.",
-    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010300"
+    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010300",
+    "addedAt": "2026-12-29T13:27:00+09:00"
   },
   {
     "title": "Signals and Systems — MATLAB Projects and Homework",
@@ -767,7 +787,8 @@ globalThis.courses = [
         "format": "ZIP",
         "url": "https://cisl.postech.ac.kr/class/eece233/233_2014f/20140926/MATLAB_lecture_2_example.zip"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:27:00+09:00"
   },
   {
     "title": "MATLAB Programming A",
@@ -790,7 +811,8 @@ globalThis.courses = [
         "format": "PDF",
         "url": "https://his.pusan.ac.kr/bbs/jang/6440/549792/download.do"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:27:00+09:00"
   },
   {
     "title": "Automatic Control",
@@ -809,7 +831,8 @@ globalThis.courses = [
       "name": "김기우",
       "email": "gwkim@inha.ac.kr",
       "profile": "https://abeek.inha.ac.kr/01_prof/01_portfolio/PlanPrintInfo.aspx?CurrSeq=149634&ViewState=Y"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "System Dynamics",
@@ -825,7 +848,8 @@ globalThis.courses = [
     "url": "https://sugang.khu.ac.kr/core?attribute=lectPlan&p_year=2026&p_term=10&p_teach=015456&p_code=MEC34001&p_subjt=MEC340&loginYn=N",
     "instructor": {
       "name": "최진환"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Digital Signal Processing",
@@ -842,7 +866,8 @@ globalThis.courses = [
       "name": "한승수",
       "email": "shan@mju.ac.kr",
       "profile": "https://cs.mju.ac.kr/profl/ince/1814/20001301/syllabusView.do"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Signal, Data and System Analysis",
@@ -860,7 +885,8 @@ globalThis.courses = [
       "name": "김기현",
       "email": "kiheankim@postech.ac.kr",
       "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=16198"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Electrical Engineering Laboratory III",
@@ -878,7 +904,8 @@ globalThis.courses = [
       "name": "박부견",
       "email": "ppg@postech.ac.kr",
       "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=15822"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Modeling and Control of Power Electronic Converters",
@@ -896,7 +923,8 @@ globalThis.courses = [
       "name": "채수용",
       "email": "sychae@postech.ac.kr",
       "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=6707"
-    }
+    },
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Energy System Design and Optimization",
@@ -908,7 +936,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The undergraduate catalog specifies MATLAB Global Optimization Toolbox for energy system optimization.",
-    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+    "url": "https://me.kaist.ac.kr/education/education_010100.html",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Vehicle Dynamics",
@@ -921,7 +950,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "ME.40016 uses CarSim and Simulink to analyze vehicle dynamics and design active chassis control.",
-    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+    "url": "https://me.kaist.ac.kr/education/education_010100.html",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Programming for Signal and Image Processing",
@@ -933,7 +963,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "ME.40058 uses MATLAB and OpenCV in programming exercises and assignments.",
-    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+    "url": "https://me.kaist.ac.kr/education/education_010100.html",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Vehicle Dynamics and Control",
@@ -945,7 +976,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The graduate catalog says ME.50076 uses CarSim and Simulink to study vehicle dynamics with active chassis control.",
-    "url": "https://me.kaist.ac.kr/education/education_020100.html"
+    "url": "https://me.kaist.ac.kr/education/education_020100.html",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Introduction to Elasticity and Micromechanics",
@@ -957,7 +989,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "ME.60039 uses MATLAB programming to support analytical derivations and numerical solutions.",
-    "url": "https://me.kaist.ac.kr/education/education_020100.html"
+    "url": "https://me.kaist.ac.kr/education/education_020100.html",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Optimum Design",
@@ -969,7 +1002,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The English-taught course catalog describes students using and building MATLAB code for structural topology optimization.",
-    "url": "https://www.jbnu.ac.kr/en/academics/curriculum/03.do"
+    "url": "https://www.jbnu.ac.kr/en/academics/curriculum/03.do",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "MATLAB",
@@ -981,7 +1015,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "Course 052351 uses MATLAB scripts to implement root finding, numerical integration and differentiation, and numerical linear algebra.",
-    "url": "https://itedu.sunmoon.ac.kr/itedu/cm/cntnts/cntntsView.do?mi=41201&cntntsId=239415"
+    "url": "https://itedu.sunmoon.ac.kr/itedu/cm/cntnts/cntntsView.do?mi=41201&cntntsId=239415",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "MATLAB Programming",
@@ -994,7 +1029,8 @@ globalThis.courses = [
     "source": "Curriculum",
     "year": 2025,
     "evidence": "The curriculum specifies MATLAB programming for engineering calculations.",
-    "url": "https://biotechnology.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBJW0042&year=2025&sust=01690&shtm=1"
+    "url": "https://biotechnology.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBJW0042&year=2025&sust=01690&shtm=1",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Physical Model Programming",
@@ -1008,7 +1044,8 @@ globalThis.courses = [
     "source": "Curriculum",
     "year": 2025,
     "evidence": "The curriculum lists MATLAB and Simulink practice, matrix operations, symbolic mathematics, and numerical analysis.",
-    "url": "https://gscenter.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0054&year=2025&sust=01692&shtm=1"
+    "url": "https://gscenter.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0054&year=2025&sust=01692&shtm=1",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Numerical Methods",
@@ -1021,7 +1058,8 @@ globalThis.courses = [
     "source": "Curriculum",
     "year": 2025,
     "evidence": "The curriculum specifies MATLAB practice in numerical methods, including roots, optimization, and linear systems.",
-    "url": "https://cart.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0055&year=2025&sust=01692&shtm=2"
+    "url": "https://cart.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0055&year=2025&sust=01692&shtm=2",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "System Control Programming I",
@@ -1035,7 +1073,8 @@ globalThis.courses = [
     "source": "Curriculum",
     "year": 2026,
     "evidence": "Students analyze dynamic response and stability with MATLAB and Simulink simulations.",
-    "url": "https://sse.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBUB0023&year=2026&sust=03660&shtm=1"
+    "url": "https://sse.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBUB0023&year=2026&sust=03660&shtm=1",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Linear Algebra",
@@ -1047,7 +1086,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The department catalog describes using MATLAB for visualization and practicing basic commands in labs.",
-    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do"
+    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "MATLAB Programming",
@@ -1059,7 +1099,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "evidence": "The department catalog lists MATLAB programming as a three-credit major elective.",
-    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do"
+    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do",
+    "addedAt": "2026-12-29T13:31:30+09:00"
   },
   {
     "title": "Introduction to Mechanical System Design and Robot Programming",
@@ -1071,7 +1112,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "url": "https://me.snu.ac.kr/교육/교과목/학부-교과목/전공필수/",
-    "evidence": "The M3228.001300 description lists MATLAB, Python and C/C++ among the languages taught for mechanical system and robot programming."
+    "evidence": "The M3228.001300 description lists MATLAB, Python and C/C++ among the languages taught for mechanical system and robot programming.",
+    "addedAt": "2026-12-29T13:36:07+09:00"
   },
   {
     "title": "Signals and Systems",
@@ -1083,7 +1125,8 @@ globalThis.courses = [
     ],
     "source": "Curriculum",
     "url": "https://bce.pusan.ac.kr/bce/5029/subview.do",
-    "evidence": "The DS3600069 course description specifies MATLAB programming exercises for applications of sampling, interpolation, Fourier transforms and filtering."
+    "evidence": "The DS3600069 course description specifies MATLAB programming exercises for applications of sampling, interpolation, Fourier transforms and filtering.",
+    "addedAt": "2026-12-29T13:36:07+09:00"
   },
   {
     "title": "MATLAB Fundamentals",
@@ -1096,7 +1139,8 @@ globalThis.courses = [
     "source": "Workshop listing",
     "url": "https://me.yonsei.ac.kr/ko/news/notices/165",
     "evidence": "The mechanical engineering department announced a four-week extracurricular course with MATLAB programming and numerical examples in mechanics. Course videos were delivered through LearnUs.",
-    "year": 2024
+    "year": 2024,
+    "addedAt": "2026-12-29T13:36:07+09:00"
   },
   {
     "title": "System Optimization",
@@ -1173,7 +1217,8 @@ globalThis.courses = [
         "format": "PDF",
         "url": "https://quantum.kumoh.ac.kr/courses/sysopt/data/genetic.pdf"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:36:07+09:00"
   },
   {
     "title": "Artificial Intelligence and Systems",
@@ -1217,7 +1262,8 @@ globalThis.courses = [
         "format": "XLSX",
         "url": "https://quantum.kumoh.ac.kr/courses/aisystem/data/data_final.xlsx"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:36:07+09:00"
   },
   {
     "title": "Damped Free Vibration in MATLAB",
@@ -1240,7 +1286,9 @@ globalThis.courses = [
         "format": "PPTX",
         "url": "https://www.yu.ac.kr/me/community/free-board.do?mode=fileDownload&articleNo=5554049&attachNo=300845"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2023-01-25"
   },
   {
     "title": "Automatic Controls",
@@ -1257,7 +1305,9 @@ globalThis.courses = [
     "instructor": {
       "name": "Youngshik Kim",
       "email": "youngshik@hanbat.ac.kr"
-    }
+    },
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2018-09"
   },
   {
     "title": "Computing in Architecture",
@@ -1277,7 +1327,9 @@ globalThis.courses = [
       "profile": "https://ipud.snu.ac.kr/146",
       "email": "robinekim@snu.ac.kr"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-03"
   },
   {
     "title": "Computer Concepts and Practice",
@@ -1303,7 +1355,9 @@ globalThis.courses = [
         "name": "추영민",
         "section": "Spring 2025 · 001"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-03"
   },
   {
     "title": "Principles and Applications of Computational Science",
@@ -1322,7 +1376,9 @@ globalThis.courses = [
       "email": "smlee@snu.ac.kr",
       "profile": "https://sees.snu.ac.kr/research-faculty/faculty/fulltime?mode=view&profidx=66"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2025-03"
   },
   {
     "title": "Physical Oceanography and Laboratory",
@@ -1341,7 +1397,9 @@ globalThis.courses = [
       "email": "hanna.ocean@snu.ac.kr",
       "profile": "https://sees.snu.ac.kr/research-faculty/faculty/fulltime?mode=view&profidx=53"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-03"
   },
   {
     "title": "Energy Resources Engineering Laboratory",
@@ -1360,7 +1418,9 @@ globalThis.courses = [
       "email": "hpark@snu.ac.kr",
       "profile": "https://eng.snu.ac.kr/about/organization/professor?md=view&email=hpark@snu.ac.kr"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Hydrogen Energy Laboratory",
@@ -1380,7 +1440,9 @@ globalThis.courses = [
       "email": "swcha@snu.ac.kr",
       "profile": "https://me.snu.ac.kr/snu__professor/차석원-cha-suk-won/"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Process Control and Design",
@@ -1400,7 +1462,9 @@ globalThis.courses = [
       "email": "jongmin@snu.ac.kr",
       "profile": "https://eng.snu.ac.kr/about/organization/professor?md=view&email=jongmin@snu.ac.kr"
     },
-    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action"
+    "syllabusLookup": "https://sugang.snu.ac.kr/sugang/co/co010.action",
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Automatic Control",
@@ -1417,7 +1481,9 @@ globalThis.courses = [
     "instructor": {
       "name": "이대우",
       "email": "baenggi@pusan.ac.kr"
-    }
+    },
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Working with DICOM Files in MATLAB",
@@ -1452,7 +1518,8 @@ globalThis.courses = [
         "format": "File Exchange",
         "url": "https://www.mathworks.com/matlabcentral/fileexchange/123355-practical-use-of-matlab-in-radiation-oncology-dicom"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00"
   },
   {
     "title": "Numerical Analysis — Aerospace Engineering",
@@ -1471,7 +1538,9 @@ globalThis.courses = [
         "name": "조동현",
         "email": "donghyun.cho@pusan.ac.kr"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2025-09"
   },
   {
     "title": "Numerical Analysis — Electrical Engineering",
@@ -1490,7 +1559,9 @@ globalThis.courses = [
         "name": "이해준",
         "email": "haejune@pusan.ac.kr"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2025-09"
   },
   {
     "title": "Numerical Analysis — Mechanical Engineering",
@@ -1525,7 +1596,9 @@ globalThis.courses = [
         "email": "jkmin@pusan.ac.kr",
         "section": "004"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-03"
   },
   {
     "title": "Signals and Systems — Electronics Engineering",
@@ -1544,7 +1617,9 @@ globalThis.courses = [
         "name": "공경보",
         "email": "kbkong@pusan.ac.kr"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Signals and Systems — Electrical Engineering",
@@ -1563,7 +1638,9 @@ globalThis.courses = [
         "name": "조광현",
         "email": "khcho@pusan.ac.kr"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00",
+    "date": "2026-09"
   },
   {
     "title": "Operations Research I — Least-Squares Audio Project",
@@ -1625,7 +1702,8 @@ globalThis.courses = [
         ],
         "url": "https://raw.githubusercontent.com/vaseline555/Least-Squares-Audio-Processing/master/src/retrieving_solver.m"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00"
   },
   {
     "title": "General Physics I — Sliding and Rolling on a Circular Track",
@@ -1671,7 +1749,8 @@ globalThis.courses = [
         ],
         "url": "https://raw.githubusercontent.com/hyukbin0912/General-Physics-Project/main/Figure4.m"
       }
-    ]
+    ],
+    "addedAt": "2026-12-29T13:58:30+09:00"
   },
   {
     "title": "MATLAB Fundamentals and Practice",
@@ -1689,7 +1768,8 @@ globalThis.courses = [
     ],
     "evidence": "Used MATLAB for engineering problem solving and data visualization.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Embedded Experiments with MATLAB",
@@ -1706,7 +1786,8 @@ globalThis.courses = [
     ],
     "evidence": "Connected Simulink to embedded boards for lab experiments.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Control System Design",
@@ -1724,7 +1805,8 @@ globalThis.courses = [
     ],
     "evidence": "Introduced MATLAB for control system simulation and compensator design.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Signals and Systems",
@@ -1742,7 +1824,8 @@ globalThis.courses = [
     ],
     "evidence": "Used MATLAB to implement signal representations and processing methods.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Engineering Application Programming",
@@ -1758,7 +1841,8 @@ globalThis.courses = [
     ],
     "evidence": "Used MATLAB for engineering modeling, numerical analysis, and plotting.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Machine Learning for Handwritten Digit Recognition",
@@ -1778,7 +1862,8 @@ globalThis.courses = [
     "evidence": "KOCW indexed this offering. An auditable edition is independently listed on K-MOOC.",
     "source": "KOCW record",
     "historical": true,
-    "url": "https://www.kmooc.kr/view/course/detail/13414"
+    "url": "https://www.kmooc.kr/view/course/detail/13414",
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Power System Simulation Lab",
@@ -1797,7 +1882,8 @@ globalThis.courses = [
     ],
     "evidence": "The course description listed MATLAB and Simulink for power system simulation.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   },
   {
     "title": "Control Engineering",
@@ -1814,6 +1900,7 @@ globalThis.courses = [
     ],
     "evidence": "The course description listed MATLAB and Simulink among software options for control engineering.",
     "source": "KOCW record",
-    "historical": true
+    "historical": true,
+    "addedAt": "2026-12-29T13:23:17+09:00"
   }
 ];

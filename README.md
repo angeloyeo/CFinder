@@ -19,6 +19,8 @@ For a file, video series or code package that readers can open, add an item to t
 
 GitHub Pages serves the root of the `main` branch.
 
+The default sort uses the latest verified course or material date. Use `date` for a known ISO date or month and `year` for year-only evidence. For verified Korean spring and fall terms, use March and September respectively as the sorting month. Undated entries appear last in both date orders. Set `addedAt` to the timestamp when an entry first joins the catalog so it can be sorted by recently added.
+
 ## Catalog coverage
 
 The catalog defaults to linked resources. [Has public materials](https://angeloyeo.github.io/CFinder/?view=materials#catalog) opens the courses with verified material links. Filter by MATLAB code, Simulink model, assignment, lecture notes, lab handout, dataset or video. The summary counts distinct material URLs across all courses. Syllabus listings can be useful evidence of software use even when the instructor keeps the exercises in an LMS. Historical records preserves eight KOCW listings separately.

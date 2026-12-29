@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CFinder · Course discovery</title>
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="courses.js?v=7" defer></script>
-  <script src="app.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="courses.js?v=8" defer></script>
+  <script src="app.js?v=8" defer></script>
 </head>
 <body>
 <div class="shell">
@@ -30,7 +30,10 @@
       <div class="section-heading"><h2 id="catalog-title">Course catalog</h2><button type="reset" form="filters">Reset filters</button></div>
       <div class="workspace">
         <form id="filters" role="search">
-          <label>Search<input id="query" type="search" placeholder="Title, university, instructor, or keyword"></label>
+          <div class="search-controls">
+            <label>Search within results<input id="query" type="search" placeholder="Title, university, instructor, or keyword"></label>
+            <label>Sort by<select id="sort"><option value="date_desc">Newest course date</option><option value="date_asc">Oldest course date</option><option value="seen_desc">Recently added to CFinder</option><option value="title">Title A–Z</option></select></label>
+          </div>
           <label>View<select id="scope"><option value="linked">All linked resources</option><option value="materials">Has public materials</option><option value="archive">Historical records</option></select></label>
           <label>University<select id="university"><option value="">All universities</option></select></label>
           <label>Product<select id="product"><option value="">All products</option></select></label>
