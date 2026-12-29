@@ -4,44 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CFinder · Course discovery</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="courses.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="courses.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
 <div class="shell">
-  <header>
+  <header class="top">
     <a class="brand" href="./"><span aria-hidden="true">C</span> CFinder</a>
-    <nav aria-label="Main navigation"><a href="#catalog">Courses</a><a href="#about">How it works</a></nav>
-    <a class="feedback" href="https://github.com/angeloyeo/CFinder/issues">Suggest a course</a>
+    <nav aria-label="Main navigation"><a href="#catalog">Catalog</a><a href="#people">Instructors</a></nav>
+    <a class="feedback" href="https://github.com/angeloyeo/CFinder/issues">Suggest a resource ↗</a>
   </header>
   <main>
     <section class="intro" aria-labelledby="page-title">
-      <div>
-        <h1 id="page-title">Find courses that use<br>MATLAB or Simulink.</h1>
-        <p>Explore syllabi, open courses, and teaching materials from universities in South Korea.</p>
-      </div>
+      <h1 id="page-title">Who teaches with<br> MATLAB or Simulink?</h1>
+      <p>Explore courses and teaching materials from universities in South Korea.</p>
       <dl class="summary">
-        <div><dt>Resources</dt><dd id="total">—</dd></div>
+        <div><dt>Linked resources</dt><dd id="total">—</dd></div>
         <div><dt>Universities</dt><dd id="institutions">—</dd></div>
+        <div><dt>Historical records</dt><dd id="historical-count">—</dd></div>
       </dl>
     </section>
-    <section class="workspace" id="catalog" aria-labelledby="catalog-title">
-      <div class="view-bar"><h2 id="catalog-title">Course catalog</h2><button type="reset" form="filters">Reset filters</button></div>
-      <form id="filters" role="search">
-        <label>Search<input id="query" type="search" placeholder="Title, university, or keyword"></label>
-        <label>University<select id="university"><option value="">All universities</option></select></label>
-        <label>Subject<select id="topic"><option value="">All subjects</option></select></label>
-        <label>Product<select id="product"><option value="">All products</option></select></label>
-        <label>Source type<select id="source"><option value="">All source types</option></select></label>
-      </form>
-      <p id="count" role="status"></p>
-      <div id="results"></div>
-      <noscript>Enable JavaScript to browse the course catalog.</noscript>
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading"><h2 id="catalog-title">Course catalog</h2><button type="reset" form="filters">Reset filters</button></div>
+      <div class="workspace">
+        <form id="filters" role="search">
+          <label>Search<input id="query" type="search" placeholder="Title, university, instructor, or keyword"></label>
+          <label>View<select id="scope"><option value="linked">All linked resources</option><option value="materials">Teaching materials</option><option value="archive">Historical records</option></select></label>
+          <label>University<select id="university"><option value="">All universities</option></select></label>
+          <label>Product<select id="product"><option value="">All products</option></select></label>
+          <label>Instructor<select id="instructor"><option value="">All instructors</option></select></label>
+        </form>
+        <div class="status-line"><p id="count" role="status"></p><p id="archive-note" hidden>KOCW listings preserved as historical records. Original course access has ended.</p></div>
+        <div id="results"></div>
+        <noscript>Enable JavaScript to browse the course catalog.</noscript>
+      </div>
     </section>
-    <section class="about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">How CFinder works</h2>
-      <p>Every entry links to a source that describes how the course or teaching resource uses MATLAB or Simulink. The source page may require sign-in to enroll or access files.</p>
+    <section class="about" id="people" aria-labelledby="people-title">
+      <div class="section-heading"><h2 id="people-title">Instructors</h2></div>
+      <div id="people-list"></div>
     </section>
   </main>
 </div>

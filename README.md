@@ -16,3 +16,9 @@ Add entries to `courses.js`. Provide a public source URL, a source type, and a b
 Course titles without an official English equivalent are translated for display. A software license page alone does not establish course use. Consolidate equivalent editions of the same resource.
 
 GitHub Pages serves the root of the `main` branch.
+
+## Catalog coverage
+
+The catalog defaults to linked resources. Teaching materials shows entries whose source lists lecture or lab files. Historical records preserves selected KOCW listings with their recorded instructor, university and year. For an archived entry, a link is included only when a separate live source has been verified.
+
+The [official K-MOOC API](https://www.data.go.kr/data/15042355/openapi.do) provides K-MOOC course metadata and requires a service key. Institution syllabi and lab pages need separate collection to establish MATLAB or Simulink use.
