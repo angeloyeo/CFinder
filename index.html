@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CFinder · Course discovery</title>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="courses.js?v=6" defer></script>
-  <script src="app.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="courses.js?v=7" defer></script>
+  <script src="app.js?v=7" defer></script>
 </head>
 <body>
 <div class="shell">
@@ -22,7 +22,8 @@
       <dl class="summary">
         <div><dt>Linked resources</dt><dd id="total">—</dd></div>
         <div><dt>Universities</dt><dd id="institutions">—</dd></div>
-        <div><dt>Historical records</dt><dd id="historical-count">—</dd></div>
+        <div><dt><a href="?view=materials#catalog">Public materials ↗</a></dt><dd id="material-count">—</dd></div>
+        <div><dt><a href="?view=archive#catalog">Historical records ↗</a></dt><dd id="historical-count">—</dd></div>
       </dl>
     </section>
     <section id="catalog" aria-labelledby="catalog-title">
@@ -30,10 +31,11 @@
       <div class="workspace">
         <form id="filters" role="search">
           <label>Search<input id="query" type="search" placeholder="Title, university, instructor, or keyword"></label>
-          <label>View<select id="scope"><option value="linked">All linked resources</option><option value="materials">Teaching materials</option><option value="archive">Historical records</option></select></label>
+          <label>View<select id="scope"><option value="linked">All linked resources</option><option value="materials">Has public materials</option><option value="archive">Historical records</option></select></label>
           <label>University<select id="university"><option value="">All universities</option></select></label>
           <label>Product<select id="product"><option value="">All products</option></select></label>
           <label>Instructor<select id="instructor"><option value="">All instructors</option></select></label>
+          <label id="material-filter">Material type<select id="material-type"><option value="">All types</option></select></label>
         </form>
         <div class="status-line"><p id="count" role="status"></p><p id="archive-note" hidden>KOCW listings preserved as historical records. Original course access has ended.</p></div>
         <div id="results"></div>

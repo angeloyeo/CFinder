@@ -1,13 +1,50 @@
 const find = id => document.getElementById(id);
 const form = find("filters");
 const people = new Map();
-const personKey = course => course.instructor ? [course.university, course.instructor.name].join(" · ") : "";
+const instructorsOf = course => course.instructors ?? (course.instructor ? [course.instructor] : []);
+const personKey = (course, person) => [course.university, person.name].join(" · ");
 const linked = courses.filter(course => !course.historical);
+const publicMaterials = linked.flatMap(course => course.materials ?? []);
+const universityNames = {
+  "Anyang University": "안양대학교",
+  "Chung-Ang University": "중앙대학교",
+  "Daegu University": "대구대학교",
+  "DGIST": "대구경북과학기술원 디지스트",
+  "Hanbat National University": "국립한밭대학교",
+  "Hanyang University": "한양대학교",
+  "Hongik University": "홍익대학교",
+  "Incheon National University": "인천대학교",
+  "Inha University": "인하대학교",
+  "Jeonbuk National University": "전북대학교",
+  "Jeonju University": "전주대학교",
+  "KAIST": "한국과학기술원 카이스트",
+  "Konkuk University": "건국대학교",
+  "Kookmin University": "국민대학교",
+  "Korea Aerospace University": "한국항공대학교",
+  "Korea University": "고려대학교",
+  "KOREATECH": "한국기술교육대학교 한기대 코리아텍",
+  "Kumoh National Institute of Technology": "국립금오공과대학교 금오공대",
+  "Kyung Hee University": "경희대학교",
+  "Mokpo National University": "국립목포대학교",
+  "Myongji University": "명지대학교",
+  "POSTECH": "포항공과대학교 포항공대 포스텍",
+  "Pusan National University": "부산대학교",
+  "Sangmyung University": "상명대학교",
+  "Sejong University": "세종대학교",
+  "Seoul National University": "서울대학교",
+  "SeoulTech": "서울과학기술대학교 서울과기대",
+  "Sun Moon University": "선문대학교",
+  "The Catholic University of Korea": "가톨릭대학교",
+  "UNIST": "울산과학기술원 유니스트",
+  "Yeungnam University": "영남대학교",
+  "Yonsei University": "연세대학교"
+};
 for (const course of courses) {
-  const key = personKey(course);
-  if (!key) continue;
-  if (!people.has(key)) people.set(key, { ...course.instructor, university: course.university, courses: [] });
-  people.get(key).courses.push(course);
+  for (const person of instructorsOf(course)) {
+    const key = personKey(course, person);
+    if (!people.has(key)) people.set(key, { ...person, university: course.university, courses: [] });
+    people.get(key).courses.push(course);
+  }
 }
 
 function options(id, values) {
@@ -16,6 +53,7 @@ function options(id, values) {
 options("university", courses.map(course => course.university));
 options("product", courses.flatMap(course => course.products));
 options("instructor", people.keys());
+options("material-type", publicMaterials.flatMap(material => material.types));
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -36,7 +74,7 @@ function emailLink(email) {
   return address;
 }
 
-function courseRow(course) {
+function courseRow(course, materialType) {
   const row = element("article", "", "course");
   const preview = element("div", "");
   const headline = element("h3", "");
@@ -46,14 +84,28 @@ function courseRow(course) {
   const original = element("p", course.originalTitle, "original");
   if (/[가-힣]/.test(course.originalTitle)) original.lang = "ko";
   preview.append(headline, original, element("p", course.evidence, "evidence"), tags);
+  const materials = (course.materials ?? []).filter(item => !materialType || item.types.includes(materialType));
+  if (materials.length) {
+    const group = element("details", "", "materials");
+    group.open = Boolean(materialType);
+    const list = element("ul", "");
+    for (const item of materials) {
+      const entry = element("li", "");
+      entry.append(link(item.label, item.url), element("small", [item.format, ...item.types].join(" · ")));
+      list.append(entry);
+    }
+    group.append(element("summary", `Public materials (${materials.length})`), list);
+    preview.append(group);
+  }
 
   const details = element("div", "", "details");
   details.append(element("strong", course.university), element("span", [course.topic, course.year].filter(Boolean).join(" · ")));
-  if (course.instructor) {
-    const person = course.instructor;
+  if (course.syllabusLookup) details.append(link("Look up the term syllabus ↗", course.syllabusLookup));
+  for (const person of instructorsOf(course)) {
     const name = [person.name, person.original].filter(Boolean).join(" / ");
-    if (person.profile) details.append(link(name, person.profile));
-    else details.append(element("span", name));
+    const label = person.section ? name + " · " + person.section : name;
+    if (person.profile) details.append(link(label, person.profile));
+    else details.append(element("span", label));
     if (person.email) details.append(emailLink(person.email));
   }
   if (course.historical && course.url) details.append(link("Related open course ↗", course.url));
@@ -63,26 +115,31 @@ function courseRow(course) {
 
 function render() {
   const scope = find("scope").value;
+  find("material-filter").hidden = scope === "archive";
+  const materialType = scope === "archive" ? "" : find("material-type").value;
   const inScope = courses.filter(course => {
     if (scope === "archive") return course.historical;
-    if (scope === "materials") return !course.historical && /materials/i.test(course.source);
+    if (scope === "materials") return !course.historical && course.materials?.length;
     return !course.historical;
   });
   const terms = find("query").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const matches = inScope.filter(course => {
-    const searchableText = [course.title, course.originalTitle, course.university, course.topic,
-      course.year, course.evidence, course.source, course.instructor?.name, course.instructor?.original,
+    const searchableText = [course.title, course.originalTitle, course.university, universityNames[course.university], course.topic,
+      course.year, course.evidence, course.source,
+      ...instructorsOf(course).flatMap(person => [person.name, person.original, person.section]),
+      ...(course.materials ?? []).flatMap(item => [item.label, item.format, ...item.types]),
       ...course.products, course.products.includes("MATLAB") ? "매트랩" : "",
       course.products.includes("Simulink") ? "시뮬링크" : ""
     ].join(" ").toLowerCase();
     return (!find("university").value || find("university").value === course.university) &&
       (!find("product").value || course.products.includes(find("product").value)) &&
-      (!find("instructor").value || find("instructor").value === personKey(course)) &&
+      (!find("instructor").value || instructorsOf(course).some(person => find("instructor").value === personKey(course, person))) &&
+      (!materialType || course.materials?.some(item => item.types.includes(materialType))) &&
       terms.every(term => searchableText.includes(term));
   });
   find("count").textContent = `${matches.length} of ${inScope.length} ${scope === "archive" ? "records" : "resources"}`;
   find("archive-note").hidden = scope !== "archive";
-  find("results").replaceChildren(...(matches.length ? matches.map(courseRow) :
+  find("results").replaceChildren(...(matches.length ? matches.map(course => courseRow(course, materialType)) :
     [element("p", "No matches. Try changing the view or resetting the filters.", "empty")]));
 }
 
@@ -111,9 +168,15 @@ for (const [key, person] of [...people].sort(([, a], [, b]) => a.university.loca
 }
 
 find("total").textContent = linked.length;
+find("material-count").textContent = new Set(publicMaterials.map(item => item.url)).size;
 find("institutions").textContent = new Set(linked.map(course => course.university)).size;
 find("historical-count").textContent = courses.length - linked.length;
 form.addEventListener("input", render);
 form.addEventListener("submit", event => event.preventDefault());
-form.addEventListener("reset", () => queueMicrotask(render));
+form.addEventListener("reset", () => setTimeout(render, 0));
+const params = new URLSearchParams(location.search);
+for (const [id, key] of [["scope", "view"], ["material-type", "type"]]) {
+  const select = find(id);
+  if ([...select.options].some(option => option.value === params.get(key))) select.value = params.get(key);
+}
 render();
