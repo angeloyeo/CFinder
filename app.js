@@ -8,6 +8,7 @@ const publicMaterials = linked.flatMap(course => course.materials ?? []);
 const universityNames = {
   "Anyang University": "안양대학교",
   "Chung-Ang University": "중앙대학교",
+  "Chungnam National University": "충남대학교",
   "Daegu University": "대구대학교",
   "DGIST": "대구경북과학기술원 디지스트",
   "Hanbat National University": "국립한밭대학교",
@@ -36,6 +37,7 @@ const universityNames = {
   "Sun Moon University": "선문대학교",
   "The Catholic University of Korea": "가톨릭대학교",
   "UNIST": "울산과학기술원 유니스트",
+  "University of Seoul": "서울시립대학교 시립대",
   "Yeungnam University": "영남대학교",
   "Yonsei University": "연세대학교"
 };
@@ -123,7 +125,8 @@ function sortCourses(matches, order) {
   const byTitle = (a, b) => a.title.localeCompare(b.title, "en");
   if (order === "title") return matches.sort(byTitle);
   if (order === "seen_desc") {
-    return matches.sort((a, b) => (b.addedAt ?? "").localeCompare(a.addedAt ?? "") || byTitle(a, b));
+    const addedTime = course => Date.parse(course.addedAt) || -Infinity;
+    return matches.sort((a, b) => addedTime(b) - addedTime(a) || byTitle(a, b));
   }
   return matches.sort((a, b) => {
     const first = courseDate(a);

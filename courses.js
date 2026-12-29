@@ -1753,6 +1753,1906 @@ globalThis.courses = [
     "addedAt": "2026-12-29T13:58:30+09:00"
   },
   {
+    "title": "Engineering Mathematics I",
+    "originalTitle": "공업수학 I",
+    "university": "Korea University",
+    "topic": "Differential equations",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Course site",
+    "year": 2016,
+    "date": "2016-03",
+    "evidence": "The spring 2016 EIEN233 course page assigns an RK4 plotting exercise using MATLAB or Octave. The instructor shares Euler and Runge–Kutta example scripts.",
+    "url": "https://github.com/kyagrd/eien215em",
+    "instructor": {
+      "name": "Ki Yung Ahn",
+      "original": "안기영",
+      "profile": "https://kyagrd.github.io/teaching"
+    },
+    "materials": [
+      {
+        "label": "euler",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kyagrd/eien215em/master/dirs/0531/euler.m"
+      },
+      {
+        "label": "rk4",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kyagrd/eien215em/master/dirs/0531/rk4.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Intelligent Robotics",
+    "originalTitle": "2022-1 Intelligent Robotics",
+    "university": "Korea University",
+    "topic": "Robotics",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Course site",
+    "year": 2022,
+    "date": "2022-03",
+    "evidence": "The spring 2022 course repository includes an introductory MATLAB tutorial, robot kinematics code and lecture slides.",
+    "url": "https://github.com/sjchoi86/2022-1-intelligent-robotics",
+    "instructor": {
+      "name": "Sungjoon Choi"
+    },
+    "materials": [
+      {
+        "label": "animate chain with joint control using sliders",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/code/animate_chain_with_joint_control_using_sliders.m"
+      },
+      {
+        "label": "damped ls",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/code/damped_ls.m"
+      },
+      {
+        "label": "fk chain",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/code/fk_chain.m"
+      },
+      {
+        "label": "fv chain",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/code/fv_chain.m"
+      },
+      {
+        "label": "tutorial 00 MATLAB",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/code/tutorial_00_MATLAB.m"
+      },
+      {
+        "label": "Week 2 Kinematics (Coordinate Transform)",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%202%20Kinematics%20(Coordinate%20Transform).pdf"
+      },
+      {
+        "label": "Week 3 Kinematics (Rodrigues and Kinematic Chain)",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%203%20Kinematics%20(Rodrigues%20and%20Kinematic%20Chain).pdf"
+      },
+      {
+        "label": "Week 4 Kinematics (FK and IK)",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%204%20Kinematics%20(FK%20and%20IK).pdf"
+      },
+      {
+        "label": "Week 5 Nullspace IK",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%205%20Nullspace%20IK.pdf"
+      },
+      {
+        "label": "Week 10 Estimation Theory in a Nutshell",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%2010%20Estimation%20Theory%20in%20a%20Nutshell.pdf"
+      },
+      {
+        "label": "Week 11 Sensor-based SLAM",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/sjchoi86/2022-1-intelligent-robotics/main/slides/Week%2011%20Sensor-based%20SLAM.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Introduction to Linear Algebra — MATLAB Recitations",
+    "originalTitle": "MAS109 Introduction to Linear Algebra",
+    "university": "KAIST",
+    "topic": "Linear algebra",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Third-party course repository",
+    "year": 2019,
+    "date": "2019-09",
+    "evidence": "A public repository identifies these as fall 2019 MAS109 materials. It contains MATLAB recitation notes and assignment prompts.",
+    "url": "https://github.com/anar-rzayev/Introduction-to-Linear-Algebra",
+    "materials": [
+      {
+        "label": "MATLAB assignment 1",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment1(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 2",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment2(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 3",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment3(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 4",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment4(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 5",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment5(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 6",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment6(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 7",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment7(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 8",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment8(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 9",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment9(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB assignment 10",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Assignments/MATLAB_assignment10(Fall%2C%202019).pdf"
+      },
+      {
+        "label": "MATLAB forifwhile",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_forifwhile.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 1",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week1.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 2",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week2.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 3",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week3.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 4",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week4.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 5",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week5.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 6",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week6.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 7",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week7.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 8",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week8.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 9",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week9.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 10",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week10.pdf"
+      },
+      {
+        "label": "MATLAB recitation · Week 11",
+        "format": "PDF",
+        "types": [
+          "Lab handout"
+        ],
+        "url": "https://raw.githubusercontent.com/anar-rzayev/Introduction-to-Linear-Algebra/main/MATLAB/Recitations/MATLAB_Week11.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Matrix Computation and Application",
+    "originalTitle": "MAS364 Matrix Computation and Application",
+    "university": "KAIST",
+    "topic": "Numerical linear algebra",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student coursework",
+    "year": 2019,
+    "date": "2019-03",
+    "evidence": "The spring 2019 MAS364 repository shares MATLAB homework for numerical linear algebra, including image compression and QR factorization code.",
+    "url": "https://github.com/yunbum-kook/MAS364-Matirx-Computation-and-Application",
+    "materials": [
+      {
+        "label": "clgs",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw03/clgs.m"
+      },
+      {
+        "label": "compress",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw02/compress.m"
+      },
+      {
+        "label": "formQ",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw03/formQ.m"
+      },
+      {
+        "label": "house",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw03/house.m"
+      },
+      {
+        "label": "MAS364 Matlab2",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw02/MAS364_Matlab2.pdf"
+      },
+      {
+        "label": "Matlab HW1",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw01/Matlab%20HW1.pdf"
+      },
+      {
+        "label": "Matlab HW3",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw03/Matlab%20HW3.pdf"
+      },
+      {
+        "label": "Matlab HW4",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw04/Matlab%20HW4.pdf"
+      },
+      {
+        "label": "Matlab HW5",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw05/Matlab%20HW5.pdf"
+      },
+      {
+        "label": "Matlab HW7",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw07/Matlab%20HW7.pdf"
+      },
+      {
+        "label": "Matlab HW8",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw08/Matlab%20HW8.pdf"
+      },
+      {
+        "label": "Matlab HW9",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw09/Matlab%20HW9.pdf"
+      },
+      {
+        "label": "mgs",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/yunbum-kook/MAS364-Matirx-Computation-and-Application/master/hw03/mgs.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Applied Mathematics — MATLAB Assignments",
+    "originalTitle": "Applied Mathematics",
+    "university": "Korea University",
+    "topic": "Numerical methods",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student coursework",
+    "year": 2014,
+    "date": "2014-03",
+    "evidence": "A spring 2014 coursework repository includes MATLAB exercises on polynomial fitting, gradient descent and Fourier methods.",
+    "url": "https://github.com/alorchhota/applied-maths",
+    "materials": [
+      {
+        "label": "Assignment5",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-5/Assignment5.pdf"
+      },
+      {
+        "label": "Assignment6",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-6/Assignment6.pdf"
+      },
+      {
+        "label": "Assignment7",
+        "format": "PDF",
+        "types": [
+          "Assignment"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-7/Assignment7.pdf"
+      },
+      {
+        "label": "createCircularMask",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-7/createCircularMask.m"
+      },
+      {
+        "label": "fourier",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-7/fourier.m"
+      },
+      {
+        "label": "gradient descent",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-6/gradient_descent.m"
+      },
+      {
+        "label": "poly fit mat",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-5/part1/poly_fit_mat.m"
+      },
+      {
+        "label": "poly fit mat",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-5/part2/poly_fit_mat.m"
+      },
+      {
+        "label": "poly fit mat",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/alorchhota/applied-maths/master/assignment-5/part3/poly_fit_mat.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Digital Signal Processing — MATLAB Projects",
+    "originalTitle": "Digital Signal Processing",
+    "university": "Yonsei University",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "evidence": "The author identifies this as Yonsei digital signal processing coursework and shares MATLAB implementations from two projects.",
+    "url": "https://github.com/euijinh/Digital-Signal-Processing",
+    "materials": [
+      {
+        "label": "DSP project1 1",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/euijinh/Digital-Signal-Processing/main/Project1/DSP_project1_1.m"
+      },
+      {
+        "label": "DSP project1 2",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/euijinh/Digital-Signal-Processing/main/Project1/DSP_project1_2.m"
+      },
+      {
+        "label": "DSP project1 3",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/euijinh/Digital-Signal-Processing/main/Project1/DSP_project1_3.m"
+      },
+      {
+        "label": "DSP Project2 1",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/euijinh/Digital-Signal-Processing/main/Project2/DSP_Project2_1.m"
+      },
+      {
+        "label": "DSP Project2 2",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/euijinh/Digital-Signal-Processing/main/Project2/DSP_Project2_2.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Signals and Systems — MATLAB Projects",
+    "originalTitle": "EEE2060 Signals and Systems",
+    "university": "Yonsei University",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "year": 2022,
+    "date": "2022-09",
+    "evidence": "The author identifies fall 2022 section 03-00 and shares MATLAB project code, including a discrete convolution implementation.",
+    "url": "https://github.com/wani-ham/EEE2060",
+    "materials": [
+      {
+        "label": "my own conv",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_1/my_own_conv.m"
+      },
+      {
+        "label": "problem1",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_2/problem1.m"
+      },
+      {
+        "label": "problem2",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_2/problem2.m"
+      },
+      {
+        "label": "problem3",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_2/problem3.m"
+      },
+      {
+        "label": "problem4",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_2/problem4.m"
+      },
+      {
+        "label": "project1 1",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_1/project1_1.m"
+      },
+      {
+        "label": "project1 2",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/EEE2060/main/Project_1/project1_2.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Information Processing Theory — Simulating Human Vision",
+    "originalTitle": "COG4101 Information Processing Theory",
+    "university": "Yonsei University",
+    "topic": "Visual perception",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "year": 2022,
+    "date": "2022-09",
+    "evidence": "The fall 2022 project uses MATLAB to simulate visual processing. The repository includes Gabor pattern and coordinate-mapping scripts.",
+    "url": "https://github.com/wani-ham/COG4101",
+    "materials": [
+      {
+        "label": "map radial",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/COG4101/main/src/map_radial.m"
+      },
+      {
+        "label": "mk gaussian",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/COG4101/main/src/mk_gaussian.m"
+      },
+      {
+        "label": "mk grating",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/COG4101/main/src/mk_grating.m"
+      },
+      {
+        "label": "V1 practice new",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/wani-ham/COG4101/main/src/V1_practice_new.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Introduction to Optimal Control — Hybrid Vehicle Energy Management",
+    "originalTitle": "AE551 Introduction to Optimal Control",
+    "university": "KAIST",
+    "topic": "Optimal control",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "evidence": "The project author identifies KAIST AE551 and shares a MATLAB implementation and manual for hybrid vehicle energy management using Pontryagin’s minimum principle.",
+    "url": "https://github.com/ColleyLi/pmp_control",
+    "materials": [
+      {
+        "label": "PMP final revised",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/ColleyLi/pmp_control/main/PMP_final_revised.m"
+      },
+      {
+        "label": "PMP manual revised",
+        "format": "PDF",
+        "types": [
+          "Lecture notes"
+        ],
+        "url": "https://raw.githubusercontent.com/ColleyLi/pmp_control/main/PMP_manual_revised.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Introduction to Mobile Robotics — Differential Drive Simulation",
+    "originalTitle": "EECE465 Introduction to Mobile Robotics",
+    "university": "POSTECH",
+    "topic": "Robotics",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "year": 2017,
+    "date": "2017-09",
+    "evidence": "The authors identify fall 2017 EECE465 and share MATLAB code for simulating a differential-drive robot with mapping and path finding.",
+    "url": "https://github.com/Jayson255/Mobile-Robotics-Term-Project",
+    "materials": [
+      {
+        "label": "checkCollision",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/checkCollision.m"
+      },
+      {
+        "label": "checkGoal",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/checkGoal.m"
+      },
+      {
+        "label": "main",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/main.m"
+      },
+      {
+        "label": "plotAll",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/plotAll.m"
+      },
+      {
+        "label": "updateVehicle",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/updateVehicle.m"
+      },
+      {
+        "label": "userCtrl",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/userCtrl.m"
+      },
+      {
+        "label": "userInit",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/Jayson255/Mobile-Robotics-Term-Project/master/userInit.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Research Paper Course — 3D Reconstruction",
+    "originalTitle": "Research Paper Course",
+    "university": "Yonsei University",
+    "topic": "Computer vision",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Student project",
+    "evidence": "The author identifies a Yonsei course project on 3D reconstruction from projected fringe patterns. The MATLAB scripts generate patterns and recover depth from camera images.",
+    "url": "https://github.com/kimthyung/3D_Reconstruction_with_Fringe_pattern",
+    "materials": [
+      {
+        "label": "computePhase",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kimthyung/3D_Reconstruction_with_Fringe_pattern/main/3D_reconstruction/computePhase.m"
+      },
+      {
+        "label": "main",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kimthyung/3D_Reconstruction_with_Fringe_pattern/main/3D_reconstruction/main.m"
+      },
+      {
+        "label": "phase2Coord vertical",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kimthyung/3D_Reconstruction_with_Fringe_pattern/main/3D_reconstruction/phase2Coord_vertical.m"
+      },
+      {
+        "label": "unwrapPhase",
+        "format": "M",
+        "types": [
+          "MATLAB code"
+        ],
+        "url": "https://raw.githubusercontent.com/kimthyung/3D_Reconstruction_with_Fringe_pattern/main/3D_reconstruction/unwrapPhase.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Digital Control",
+    "originalTitle": "디지털제어",
+    "university": "University of Seoul",
+    "topic": "Digital control",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Instructor course site",
+    "year": 2024,
+    "date": "2024-03",
+    "evidence": "The instructor’s spring 2024 course pairs lecture notes with MATLAB Live Scripts and Simulink models for sampling, stability and feedback design.",
+    "url": "https://github.com/CDSL-UoS/Course_Digital-Control_2024",
+    "instructor": {
+      "name": "Gyunghoon Park",
+      "original": "박경훈",
+      "email": "gyunghoon.park@uos.ac.kr"
+    },
+    "materials": [
+      {
+        "label": "CH00 Introduction",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH00_Introduction.pdf"
+      },
+      {
+        "label": "CH02 Discrete-time Systems and z-Transform",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH02_Discrete-time%20Systems%20and%20z-Transform.pdf"
+      },
+      {
+        "label": "CH03 Sampling and Reconstruction",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH03_Sampling%20and%20Reconstruction.pdf"
+      },
+      {
+        "label": "CH04 Open-loop Discrete-time Systems",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH04_Open-loop%20Discrete-time%20Systems.pdf"
+      },
+      {
+        "label": "CH05 Closed-loop Systems",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH05_Closed-loop%20Systems.pdf"
+      },
+      {
+        "label": "CH06 System Time-response Characteristics",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH06_System%20Time-response%20Characteristics.pdf"
+      },
+      {
+        "label": "CH07 Stability Analysis Techniques",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH07_Stability%20Analysis%20Techniques.pdf"
+      },
+      {
+        "label": "CH08 Digital Control Design",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/Lecture_Notes/CH08_Digital%20Control%20Design.pdf"
+      },
+      {
+        "label": "2-a · z-transform",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-a/main.mlx"
+      },
+      {
+        "label": "2-a · z-transform · sim_topic4",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-a/sim_topic4.slx"
+      },
+      {
+        "label": "2-b · Discrete-time system implementation",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-b/main.mlx"
+      },
+      {
+        "label": "2-b · Discrete-time system implementation · sim_topic1",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-b/sim_topic1.slx"
+      },
+      {
+        "label": "2-b · Discrete-time system implementation · sim_topic2",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-b/sim_topic2.slx"
+      },
+      {
+        "label": "2-c · State-variable models",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-c/main.mlx"
+      },
+      {
+        "label": "2-c · State-variable models · sim_topic1",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-c/sim_topic1.slx"
+      },
+      {
+        "label": "2-c · State-variable models · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH02/2-c/sim_topic3.slx"
+      },
+      {
+        "label": "3-a · Sampling and data hold",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH03/3-a/main.mlx"
+      },
+      {
+        "label": "3-a · Sampling and data hold · sim_topic1",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH03/3-a/sim_topic1.slx"
+      },
+      {
+        "label": "3-a · Sampling and data hold · sim_topic2",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH03/3-a/sim_topic2.slx"
+      },
+      {
+        "label": "4-a · Pulse transfer functions",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-a/main.mlx"
+      },
+      {
+        "label": "4-a · Pulse transfer functions · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-a/sim_topic3.slx"
+      },
+      {
+        "label": "4-b · Sampled-data state variables",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-b/main.mlx"
+      },
+      {
+        "label": "4-b · Sampled-data state variables · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-b/sim_topic3.slx"
+      },
+      {
+        "label": "4-c · Interconnected open-loop models",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-c/main.mlx"
+      },
+      {
+        "label": "4-d · Sampled-data systems with delay",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH04/4-d/main.mlx"
+      },
+      {
+        "label": "5-a · Closed-loop sampled-data systems",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH05/5-a/main.mlx"
+      },
+      {
+        "label": "5-a · Closed-loop sampled-data systems · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH05/5-a/sim_topic3.slx"
+      },
+      {
+        "label": "6-a · Closed-loop system response",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH06/6-a/main.mlx"
+      },
+      {
+        "label": "6-b · System type and the internal model principle",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH06/6-b/main.mlx"
+      },
+      {
+        "label": "6-b · System type and the internal model principle · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH06/6-b/sim_topic3.slx"
+      },
+      {
+        "label": "7-a · Discrete-time stability",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH07/7-a/main.mlx"
+      },
+      {
+        "label": "7-a · Discrete-time stability · sim_topic4",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH07/7-a/sim_topic4.slx"
+      },
+      {
+        "label": "7-b · Root locus and Jury test",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH07/7-b/main.mlx"
+      },
+      {
+        "label": "7-c · Nyquist and stability margins",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH07/7-c/main.mlx"
+      },
+      {
+        "label": "8-a · Sensitivity function",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH08/8-a/main.mlx"
+      },
+      {
+        "label": "8-a · Sensitivity function · sim_topic2",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH08/8-a/sim_topic2.slx"
+      },
+      {
+        "label": "8-b · Phase-lag compensation",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH08/8-b/main.mlx"
+      },
+      {
+        "label": "9-a · State feedback",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH09_11/9-a/main.mlx"
+      },
+      {
+        "label": "9-a · State feedback · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH09_11/9-a/sim_topic3.slx"
+      },
+      {
+        "label": "9-b · Observer-based output feedback",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH09_11/9-b/main.mlx"
+      },
+      {
+        "label": "9-b · Observer-based output feedback · sim_topic2",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH09_11/9-b/sim_topic2.slx"
+      },
+      {
+        "label": "9-b · Observer-based output feedback · sim_topic3",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Digital-Control_2024/main/MATLAB-Simulink/CH09_11/9-b/sim_topic3.slx"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Stochastic Optimal Control",
+    "originalTitle": "제어시스템특론 — 확률 최적 제어",
+    "university": "University of Seoul",
+    "topic": "Stochastic control",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Instructor course site",
+    "year": 2024,
+    "date": "2024-03",
+    "evidence": "The instructor shares Monte Carlo and Markov-chain inventory simulations as Live Scripts with PDF companions for the spring 2024 course.",
+    "url": "https://github.com/CDSL-UoS/Course_Stochastic-Control_2024",
+    "instructor": {
+      "name": "Gyunghoon Park",
+      "original": "박경훈",
+      "email": "gyunghoon.park@uos.ac.kr"
+    },
+    "materials": [
+      {
+        "label": "inventory model example",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Stochastic-Control_2024/main/SC/inventory_model_example.mlx"
+      },
+      {
+        "label": "inventory model example",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Stochastic-Control_2024/main/SC/inventory_model_example.pdf"
+      },
+      {
+        "label": "monte carlo example",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Stochastic-Control_2024/main/SC/monte_carlo_example.mlx"
+      },
+      {
+        "label": "monte carlo example",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/CDSL-UoS/Course_Stochastic-Control_2024/main/SC/monte_carlo_example.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Automatic Control Engineering",
+    "originalTitle": "자동제어공학",
+    "university": "Kyung Hee University",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Instructor course site",
+    "evidence": "The instructor’s public course repository includes lecture notes, MATLAB examples on PID and state feedback, and a quarter-car active suspension model.",
+    "url": "https://github.com/donghani/class-automatic-control",
+    "instructor": {
+      "name": "김동한",
+      "email": "donghani@khu.ac.kr"
+    },
+    "materials": [
+      {
+        "label": "build qc model",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/build_qc_model.m"
+      },
+      {
+        "label": "plot qc results",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/plot_qc_results.m"
+      },
+      {
+        "label": "quarter car active",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/quarter_car_active.slx"
+      },
+      {
+        "label": "quarter car init",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/quarter_car_init.m"
+      },
+      {
+        "label": "quarter car plant",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/quarter_car_plant.m"
+      },
+      {
+        "label": "quarter car recalc callback",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/quarter_car_simulation/quarter_car_recalc_callback.m"
+      },
+      {
+        "label": "control demo 5 statespace",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/state-space/control_demo_5_statespace.m"
+      },
+      {
+        "label": "create simulink models",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/state-space/create_simulink_models.m"
+      },
+      {
+        "label": "lqr 5sec design",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/state-space/lqr_5sec_design.m"
+      },
+      {
+        "label": "state feedback with integral ex",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/state-space/state_feedback_with_integral_ex.m"
+      },
+      {
+        "label": "control demo 1 pid",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/transfer-function/control_demo_1_pid.m"
+      },
+      {
+        "label": "control demo 2 analysis",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/transfer-function/control_demo_2_analysis.m"
+      },
+      {
+        "label": "control demo 3 compensator",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/transfer-function/control_demo_3_compensator.m"
+      },
+      {
+        "label": "control demo 4 noise filter",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/transfer-function/control_demo_4_noise_filter.m"
+      },
+      {
+        "label": "root locus k",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/MATLAB/transfer-function/root_locus_k.m"
+      },
+      {
+        "label": "0 자동제어 과목 소개",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/0%20%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B4%20%EA%B3%BC%EB%AA%A9%20%EC%86%8C%EA%B0%9C.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 01장",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_01%EC%9E%A5.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 02장",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_02%EC%9E%A5.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 03v3",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_03v3.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 04v03",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_04v03.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 05v01",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_05v01.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 06v02",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_06v02.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 07v1",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_07v1.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 07부록 Ziegler-Nichols-method",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_07%EB%B6%80%EB%A1%9D_Ziegler-Nichols-method.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 08v01",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_08v01.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 09v01",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_09v01.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 09v02",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_09v02.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 10v01",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_10v01.pdf"
+      },
+      {
+        "label": "Kuo의자동제어10e 11v02",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "PDF",
+        "url": "https://raw.githubusercontent.com/donghani/class-automatic-control/main/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Kuo%EC%9D%98%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B410e_11v02.pdf"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Control System Design",
+    "originalTitle": "제어시스템설계",
+    "university": "Chungnam National University",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Instructor course site",
+    "year": 2026,
+    "evidence": "The instructor publishes weekly Live Scripts, Simulink models and student exercises on modeling, root locus, frequency response and compensator design.",
+    "url": "https://github.com/wkyouncnu/Control-System-Design_Released",
+    "instructor": {
+      "name": "윤원근"
+    },
+    "materials": [
+      {
+        "label": "Week 1 · Open- and closed-loop systems · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W01_OpenClosedLoop/W01_LectureNote.mlx"
+      },
+      {
+        "label": "Week 1 · Open- and closed-loop systems · OpenClosed",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W01_OpenClosedLoop/W01_OpenClosed.slx"
+      },
+      {
+        "label": "Week 1 · Open- and closed-loop systems · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W01_OpenClosedLoop/hw/W01_HW.mlx"
+      },
+      {
+        "label": "Week 2 · Transfer-function modeling · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W02_Modeling_TF/W02_LectureNote.mlx"
+      },
+      {
+        "label": "Week 2 · Transfer-function modeling · MSD ThreeWays",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W02_Modeling_TF/W02_MSD_ThreeWays.slx"
+      },
+      {
+        "label": "Week 2 · Transfer-function modeling · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W02_Modeling_TF/hw/W02_HW.mlx"
+      },
+      {
+        "label": "Week 3 · State space and linearization · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W03_StateSpace_Linearization/W03_LectureNote.mlx"
+      },
+      {
+        "label": "Week 3 · State space and linearization · Pendulum NonlinVsLin",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W03_StateSpace_Linearization/W03_Pendulum_NonlinVsLin.slx"
+      },
+      {
+        "label": "Week 3 · State space and linearization · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W03_StateSpace_Linearization/hw/W03_HW.mlx"
+      },
+      {
+        "label": "Week 4 · Time response · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W04_TimeResponse/W04_LectureNote.mlx"
+      },
+      {
+        "label": "Week 4 · Time response · LowPass",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W04_TimeResponse/W04_LowPass.slx"
+      },
+      {
+        "label": "Week 4 · Time response · SecondOrder Sweep",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W04_TimeResponse/W04_SecondOrder_Sweep.slx"
+      },
+      {
+        "label": "Week 4 · Time response · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W04_TimeResponse/hw/W04_HW.mlx"
+      },
+      {
+        "label": "Week 5 · Stability and steady-state error · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W05_Stability_SSError/W05_LectureNote.mlx"
+      },
+      {
+        "label": "Week 5 · Stability and steady-state error · SteadyStateError",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W05_Stability_SSError/W05_SteadyStateError.slx"
+      },
+      {
+        "label": "Week 5 · Stability and steady-state error · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W05_Stability_SSError/hw/W05_HW.mlx"
+      },
+      {
+        "label": "Week 6 · Root locus basics · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W06_RootLocus_Basics/W06_LectureNote.mlx"
+      },
+      {
+        "label": "Week 6 · Root locus basics · Rlocus Verify",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W06_RootLocus_Basics/W06_Rlocus_Verify.slx"
+      },
+      {
+        "label": "Week 6 · Root locus basics · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W06_RootLocus_Basics/hw/W06_HW.mlx"
+      },
+      {
+        "label": "Week 7 · Root locus design · Design Verify",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W07_RootLocus_Design/W07_Design_Verify.slx"
+      },
+      {
+        "label": "Week 7 · Root locus design · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W07_RootLocus_Design/W07_LectureNote.mlx"
+      },
+      {
+        "label": "Week 7 · Root locus design · PD Noise",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W07_RootLocus_Design/W07_PD_Noise.slx"
+      },
+      {
+        "label": "Week 7 · Root locus design · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W07_RootLocus_Design/hw/W07_HW.mlx"
+      },
+      {
+        "label": "Week 8 · Bode response · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W08_Bode/W08_LectureNote.mlx"
+      },
+      {
+        "label": "Week 8 · Bode response · RC SineCompare",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W08_Bode/W08_RC_SineCompare.slx"
+      },
+      {
+        "label": "Week 8 · Bode response · SineSweep",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W08_Bode/W08_SineSweep.slx"
+      },
+      {
+        "label": "Week 8 · Bode response · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W08_Bode/hw/W08_HW.mlx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · E1 LoopOnce",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_E1_LoopOnce.slx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · E2 GainMargin",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_E2_GainMargin.slx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · E3 DelayMargin",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_E3_DelayMargin.slx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · E4 Bandwidth",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_E4_Bandwidth.slx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_LectureNote.mlx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · Margin Check",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/W09_Margin_Check.slx"
+      },
+      {
+        "label": "Week 9 · Nyquist and margins · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W09_Nyquist_Margin/hw/W09_HW.mlx"
+      },
+      {
+        "label": "Week 10 · Frequency-domain design · W10A LoopShaping",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W10A_LoopShaping/W10A_LoopShaping.slx"
+      },
+      {
+        "label": "Week 10 · Frequency-domain design · W10B FreqDesign",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W10B_FreqDesign_App/W10B_FreqDesign.slx"
+      },
+      {
+        "label": "Week 10 · Frequency-domain design · Lecture note",
+        "types": [
+          "Lecture notes"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W10_FreqDesign_PID/W10_LectureNote.mlx"
+      },
+      {
+        "label": "Week 10 · Frequency-domain design · PID AntiWindup",
+        "types": [
+          "Simulink model"
+        ],
+        "format": "SLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W10_FreqDesign_PID/W10_PID_AntiWindup.slx"
+      },
+      {
+        "label": "Week 10 · Frequency-domain design · Assignment",
+        "types": [
+          "Assignment"
+        ],
+        "format": "MLX",
+        "url": "https://raw.githubusercontent.com/wkyouncnu/Control-System-Design_Released/main/W10_FreqDesign_PID/hw/W10_HW.mlx"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
+    "title": "Mechatronics",
+    "originalTitle": "메카트로닉스",
+    "university": "Yonsei University",
+    "topic": "Mechatronics",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Course repository",
+    "year": 2026,
+    "date": "2026-09",
+    "evidence": "The public fall 2026 course schedule lists Raspberry Pi Simulink and motor control labs. The repository publishes a MATLAB encoder support script for week 13.",
+    "url": "https://github.com/GrindPear/Mecha2026",
+    "materials": [
+      {
+        "label": "encoder patch",
+        "types": [
+          "MATLAB code"
+        ],
+        "format": "M",
+        "url": "https://raw.githubusercontent.com/GrindPear/Mecha2026/main/Week_13/encoder_patch.m"
+      }
+    ],
+    "addedAt": "2026-12-29T05:08:20.632Z"
+  },
+  {
     "title": "MATLAB Fundamentals and Practice",
     "originalTitle": "Matlab이해 및 실습",
     "university": "Incheon National University",
