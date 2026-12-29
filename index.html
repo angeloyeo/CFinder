@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CFinder | 국내 MATLAB 수업</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="courses.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./">CFinder</a>
+    <h1>국내 MATLAB 수업</h1>
+    <p>대학별 수업과 MATLAB 활용 사례를 찾아보세요.</p>
+  </div>
+</header>
+<main class="wrap">
+  <form role="search">
+    <label>검색<input id="query" type="search" placeholder="과목명, 대학, 활용 사례"></label>
+    <label>대학<select id="university"><option value="">전체 대학</option></select></label>
+    <label>분야<select id="topic"><option value="">전체 분야</option></select></label>
+  </form>
+  <p class="notice">초기 목록은 KOCW 검색에서 확인한 과거 수업입니다. KOCW는 2026년 12월 30일 서비스를 종료합니다. <a href="https://www.kocw.net/home/notice/noticeView.do?nt=1&amp;noticeId=15032">종료 공지</a></p>
+  <p id="count" role="status"></p>
+  <section id="results" aria-label="수업 목록"></section>
+  <noscript>수업 목록을 표시하려면 JavaScript를 켜 주세요.</noscript>
+</main>
+<footer class="wrap"><a href="https://github.com/angeloyeo/CFinder/issues">자료 제보 및 수정 요청</a></footer>
+</body>
+</html>
