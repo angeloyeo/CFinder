@@ -30,6 +30,12 @@ function link(text, url) {
   return node;
 }
 
+function emailLink(email) {
+  const address = link(email, "mailto:" + email);
+  address.className = "instructor-email";
+  return address;
+}
+
 function courseRow(course) {
   const row = element("article", "", "course");
   const preview = element("div", "");
@@ -48,6 +54,7 @@ function courseRow(course) {
     const name = [person.name, person.original].filter(Boolean).join(" / ");
     if (person.profile) details.append(link(name, person.profile));
     else details.append(element("span", name));
+    if (person.email) details.append(emailLink(person.email));
   }
   if (course.historical && course.url) details.append(link("Related open course ↗", course.url));
   row.append(preview, details);
@@ -97,7 +104,9 @@ for (const [key, person] of [...people].sort(([, a], [, b]) => a.university.loca
     });
     actions.append(action);
   }
-  card.append(heading, element("p", person.university), actions);
+  card.append(heading);
+  if (person.email) card.append(emailLink(person.email));
+  card.append(element("p", person.university), actions);
   find("people-list").append(card);
 }
 

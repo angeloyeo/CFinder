@@ -27,7 +27,8 @@ globalThis.courses = [
     "instructor": {
       "name": "Kwang In Kim",
       "original": "김광인",
-      "profile": "https://eee.postech.ac.kr/faculty-research/professor/view.php?id=9255"
+      "profile": "https://eee.postech.ac.kr/faculty-research/professor/view.php?id=9255",
+      "email": "kimkin@postech.ac.kr"
     }
   },
   {
@@ -83,7 +84,9 @@ globalThis.courses = [
     "url": "https://www.kmooc.kr/view/course/detail/13414",
     "instructor": {
       "name": "Yongho Choi",
-      "original": "최용호"
+      "original": "최용호",
+      "email": "yongho_choi@daegu.ac.kr",
+      "profile": "https://sites.google.com/view/yh-choi/"
     }
   },
   {
@@ -98,7 +101,12 @@ globalThis.courses = [
     "source": "Open course",
     "year": 2019,
     "evidence": "Week 5 includes d–q transformation exercises in MATLAB and Simulink. Later weeks use MATLAB for PWM simulation and PID tuning.",
-    "url": "https://www.kmooc.kr/view/course/detail/5661"
+    "url": "https://www.kmooc.kr/view/course/detail/5661",
+    "instructor": {
+      "name": "이영일",
+      "email": "yilee@seoultech.ac.kr",
+      "profile": "https://eie.seoultech.ac.kr/intro/prof/?togo=list&menu=1143&profidx=02272"
+    }
   },
   {
     "title": "Next-Generation Satellite Communications",
@@ -114,7 +122,8 @@ globalThis.courses = [
     "url": "https://www.kmooc.kr/view/course/detail/20992",
     "instructor": {
       "name": "윤지중",
-      "profile": "https://octolab.kau.ac.kr/about-2/"
+      "profile": "https://octolab.kau.ac.kr/about-2/",
+      "email": "z.yoon@kau.ac.kr"
     }
   },
   {
@@ -235,6 +244,80 @@ globalThis.courses = [
     "url": "https://me.cau.ac.kr/bbs/board.php?bo_table=sub5_4&wr_id=2901"
   },
   {
+    "title": "Robot Manipulator and Underwater Robot Application",
+    "originalTitle": "Robot Manipulator and Underwater Robot Application",
+    "university": "SeoulTech",
+    "topic": "Robotics",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Open course",
+    "evidence": "Week 5 of the K-MOOC course includes a MATLAB lab on position kinematics.",
+    "url": "https://www.kmooc.kr/view/course/detail/5667",
+    "instructor": {
+      "name": "김진현",
+      "email": "jinhyun@seoultech.ac.kr",
+      "profile": "https://mech.seoultech.ac.kr/people/faculty/"
+    }
+  },
+  {
+    "title": "3D Motion Capture and Applications",
+    "originalTitle": "3D 모션캡쳐와 관련 기술의 적용",
+    "university": "Incheon National University",
+    "topic": "Motion capture",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Open course",
+    "year": 2026,
+    "evidence": "K-MOOC lesson 5-2 uses MATLAB to plot motion-capture data.",
+    "url": "https://www.kmooc.kr/view/course/detail/20826",
+    "instructor": {
+      "name": "박기원",
+      "email": "kiwon@inu.ac.kr",
+      "profile": "https://bio-robot.inu.ac.kr/profl/meca/1682/20181008/empView.do?haksaDeptCode=0000814"
+    }
+  },
+  {
+    "title": "Real-Time Motor Control and Laboratory",
+    "originalTitle": "실시간모터제어및실험",
+    "university": "KOREATECH",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Curriculum",
+    "evidence": "MCA664 uses MATLAB and Simulink to simulate control of servo motors, with lab work on DC motors and permanent-magnet synchronous motors.",
+    "url": "https://www.koreatech.ac.kr/menu.es?mid=a80303010300"
+  },
+  {
+    "title": "Signals and Systems MATLAB Project Lecture",
+    "originalTitle": "MATLAB lecture for signals and systems project",
+    "university": "POSTECH",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Lecture materials",
+    "year": 2012,
+    "evidence": "The university lab's EECE233 archive hosts a PowerPoint lecture on MATLAB for the signals and systems project.",
+    "url": "https://cisl.postech.ac.kr/class/eece233/233_2012f/MATLAB_lec_01.ppt"
+  },
+  {
+    "title": "MATLAB Programming A",
+    "originalTitle": "MATLAB Programming A - 강의자료 01",
+    "university": "Pusan National University",
+    "topic": "Programming",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Lecture materials",
+    "year": 2014,
+    "evidence": "The university hosts the first lecture handout for MATLAB Programming A as a PDF.",
+    "url": "https://his.pusan.ac.kr/bbs/jang/6440/549792/download.do"
+  },
+  {
     "title": "MATLAB Fundamentals and Practice",
     "originalTitle": "Matlab이해 및 실습",
     "university": "Incheon National University",
@@ -242,7 +325,8 @@ globalThis.courses = [
     "topic": "Programming",
     "instructor": {
       "name": "최병조",
-      "profile": "https://ese.inu.ac.kr/profl/ese/1462/6191/artclView.do"
+      "profile": "https://ese.inu.ac.kr/profl/ese/1462/6191/artclView.do",
+      "email": "bjc97r@inu.ac.kr"
     },
     "products": [
       "MATLAB"
@@ -275,7 +359,9 @@ globalThis.courses = [
     "year": 2023,
     "topic": "Control systems",
     "instructor": {
-      "name": "서삼준"
+      "name": "서삼준",
+      "email": "ssj@anyang.ac.kr",
+      "profile": "https://www.anyang.ac.kr/electronic/professor/introduction-of-faculty-members.do"
     },
     "products": [
       "MATLAB"
@@ -292,7 +378,8 @@ globalThis.courses = [
     "topic": "Signal processing",
     "instructor": {
       "name": "박소령",
-      "profile": "https://ice.catholic.ac.kr/ice/faculty/teacher.do?mode=view&persNo=210310076"
+      "profile": "https://ice.catholic.ac.kr/ice/faculty/teacher.do?mode=view&persNo=210310076",
+      "email": "srpark@catholic.ac.kr"
     },
     "products": [
       "MATLAB"
@@ -325,7 +412,9 @@ globalThis.courses = [
     "topic": "Machine learning",
     "instructor": {
       "name": "Yongho Choi",
-      "original": "최용호"
+      "original": "최용호",
+      "email": "yongho_choi@daegu.ac.kr",
+      "profile": "https://sites.google.com/view/yh-choi/"
     },
     "products": [
       "MATLAB"
@@ -342,7 +431,9 @@ globalThis.courses = [
     "year": 2019,
     "topic": "Power systems",
     "instructor": {
-      "name": "박태식"
+      "name": "박태식",
+      "email": "tspark@mokpo.ac.kr",
+      "profile": "https://elec-con.mokpo.ac.kr/elec-con/10187/subview.do"
     },
     "products": [
       "MATLAB",
