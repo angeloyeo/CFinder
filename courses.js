@@ -587,6 +587,80 @@ globalThis.courses = [
     "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do"
   },
   {
+    "title": "Introduction to Mechanical System Design and Robot Programming",
+    "originalTitle": "기계시스템 설계와 로봇 프로그래밍의 기초",
+    "university": "Seoul National University",
+    "topic": "Robotics",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "url": "https://me.snu.ac.kr/교육/교과목/학부-교과목/전공필수/",
+    "evidence": "The M3228.001300 description lists MATLAB, Python and C/C++ among the languages taught for mechanical system and robot programming."
+  },
+  {
+    "title": "Signals and Systems",
+    "originalTitle": "신호및시스템",
+    "university": "Pusan National University",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "url": "https://bce.pusan.ac.kr/bce/5029/subview.do",
+    "evidence": "The DS3600069 course description specifies MATLAB programming exercises for applications of sampling, interpolation, Fourier transforms and filtering."
+  },
+  {
+    "title": "MATLAB Fundamentals",
+    "originalTitle": "MATLAB 기초 과정",
+    "university": "Yonsei University",
+    "topic": "Programming",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Workshop listing",
+    "url": "https://me.yonsei.ac.kr/ko/news/notices/165",
+    "evidence": "The mechanical engineering department announced a four-week extracurricular course with MATLAB programming and numerical examples in mechanics. Course videos were delivered through LearnUs.",
+    "year": 2024
+  },
+  {
+    "title": "System Optimization",
+    "originalTitle": "DA1011 System Optimization",
+    "university": "Kumoh National Institute of Technology",
+    "topic": "Optimization",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Lecture materials",
+    "url": "https://quantum.kumoh.ac.kr/courses/sysopt/",
+    "evidence": "The instructor’s course site posts lecture notes and identifies MATLAB-based board control and quality-control homework. The hardware lab lists MATLAB and Simulink Arduino support packages.",
+    "year": 2026,
+    "instructor": {
+      "name": "Hyunsoo Lee",
+      "email": "hsl@kumoh.ac.kr",
+      "profile": "https://quantum.kumoh.ac.kr/"
+    }
+  },
+  {
+    "title": "Artificial Intelligence and Systems",
+    "originalTitle": "IDI045 Artificial Intelligence and Systems",
+    "university": "Kumoh National Institute of Technology",
+    "topic": "Modeling",
+    "products": [
+      "Simulink"
+    ],
+    "source": "Lecture materials",
+    "url": "https://quantum.kumoh.ac.kr/courses/aisystem/",
+    "evidence": "The instructor’s course site lists homework on a two-mass system and specifies Simulink and Simscape for the October 8 class.",
+    "year": 2024,
+    "instructor": {
+      "name": "Hyunsoo Lee",
+      "email": "hsl@kumoh.ac.kr",
+      "profile": "https://quantum.kumoh.ac.kr/"
+    }
+  },
+  {
     "title": "MATLAB Fundamentals and Practice",
     "originalTitle": "Matlab이해 및 실습",
     "university": "Incheon National University",
