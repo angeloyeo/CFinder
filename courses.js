@@ -318,6 +318,275 @@ globalThis.courses = [
     "url": "https://his.pusan.ac.kr/bbs/jang/6440/549792/download.do"
   },
   {
+    "title": "Automatic Control",
+    "originalTitle": "자동제어",
+    "university": "Inha University",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Syllabus",
+    "year": 2020,
+    "evidence": "MEG3165 includes MATLAB and Simulink demonstrations, root-locus examples, and a PID gain design assignment.",
+    "url": "https://abeek.inha.ac.kr/01_prof/01_portfolio/PlanPrintInfo.aspx?CurrSeq=149634&ViewState=Y",
+    "instructor": {
+      "name": "김기우",
+      "email": "gwkim@inha.ac.kr",
+      "profile": "https://abeek.inha.ac.kr/01_prof/01_portfolio/PlanPrintInfo.aspx?CurrSeq=149634&ViewState=Y"
+    }
+  },
+  {
+    "title": "System Dynamics",
+    "originalTitle": "시스템동역학",
+    "university": "Kyung Hee University",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Syllabus",
+    "year": 2026,
+    "evidence": "MEC34001 lists MATLAB for system modeling in week 12, alongside RecurDyn and control theory.",
+    "url": "https://sugang.khu.ac.kr/core?attribute=lectPlan&p_year=2026&p_term=10&p_teach=015456&p_code=MEC34001&p_subjt=MEC340&loginYn=N",
+    "instructor": {
+      "name": "최진환"
+    }
+  },
+  {
+    "title": "Digital Signal Processing",
+    "originalTitle": "디지털신호처리",
+    "university": "Myongji University",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Syllabus",
+    "evidence": "JEC02313 introduces MATLAB in weeks 1 and 2 alongside sampling, then covers FIR filter design and frequency response.",
+    "url": "https://cs.mju.ac.kr/profl/ince/1814/20001301/syllabusView.do",
+    "instructor": {
+      "name": "한승수",
+      "email": "shan@mju.ac.kr",
+      "profile": "https://cs.mju.ac.kr/profl/ince/1814/20001301/syllabusView.do"
+    }
+  },
+  {
+    "title": "Signal, Data and System Analysis",
+    "originalTitle": "신호, 데이터, 시스템 분석",
+    "university": "POSTECH",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Syllabus",
+    "year": 2026,
+    "evidence": "The syllabus teaches signal and image processing, numerical methods, and data analysis in MATLAB, starting with two weeks of MATLAB programming.",
+    "url": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=16198",
+    "instructor": {
+      "name": "김기현",
+      "email": "kiheankim@postech.ac.kr",
+      "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=16198"
+    }
+  },
+  {
+    "title": "Electrical Engineering Laboratory III",
+    "originalTitle": "전자전기공학실험3",
+    "university": "POSTECH",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Syllabus",
+    "year": 2026,
+    "evidence": "Students use MATLAB to verify control-system responses and controller designs based on Bode and Nyquist plots.",
+    "url": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=15822",
+    "instructor": {
+      "name": "박부견",
+      "email": "ppg@postech.ac.kr",
+      "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=15822"
+    }
+  },
+  {
+    "title": "Modeling and Control of Power Electronic Converters",
+    "originalTitle": "전력 전자 컨버터 모델링 및 제어",
+    "university": "POSTECH",
+    "topic": "Power electronics",
+    "products": [
+      "Simulink"
+    ],
+    "source": "Syllabus",
+    "year": 2022,
+    "evidence": "The syllabus lists Simulink as one of several tools students may choose for their individual project.",
+    "url": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=6707",
+    "instructor": {
+      "name": "채수용",
+      "email": "sychae@postech.ac.kr",
+      "profile": "https://plms.postech.ac.kr/local/ubion/course/syllabusV.php?id=6707"
+    }
+  },
+  {
+    "title": "Energy System Design and Optimization",
+    "originalTitle": "에너지 시스템 최적설계",
+    "university": "KAIST",
+    "topic": "Energy systems",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "The undergraduate catalog specifies MATLAB Global Optimization Toolbox for energy system optimization.",
+    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+  },
+  {
+    "title": "Vehicle Dynamics",
+    "originalTitle": "차량동역학",
+    "university": "KAIST",
+    "topic": "Vehicle dynamics",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Curriculum",
+    "evidence": "ME.40016 uses CarSim and Simulink to analyze vehicle dynamics and design active chassis control.",
+    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+  },
+  {
+    "title": "Programming for Signal and Image Processing",
+    "originalTitle": "신호 및 영상처리를 위한 프로그래밍",
+    "university": "KAIST",
+    "topic": "Signal processing",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "ME.40058 uses MATLAB and OpenCV in programming exercises and assignments.",
+    "url": "https://me.kaist.ac.kr/education/education_010100.html"
+  },
+  {
+    "title": "Vehicle Dynamics and Control",
+    "originalTitle": "차량동역학 및 제어",
+    "university": "KAIST",
+    "topic": "Vehicle dynamics",
+    "products": [
+      "Simulink"
+    ],
+    "source": "Curriculum",
+    "evidence": "The graduate catalog says ME.50076 uses CarSim and Simulink to study vehicle dynamics with active chassis control.",
+    "url": "https://me.kaist.ac.kr/education/education_020100.html"
+  },
+  {
+    "title": "Introduction to Elasticity and Micromechanics",
+    "originalTitle": "탄성학 및 미시역학 개론",
+    "university": "KAIST",
+    "topic": "Mechanics",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "ME.60039 uses MATLAB programming to support analytical derivations and numerical solutions.",
+    "url": "https://me.kaist.ac.kr/education/education_020100.html"
+  },
+  {
+    "title": "Optimum Design",
+    "originalTitle": "Optimum Design",
+    "university": "Jeonbuk National University",
+    "topic": "Optimization",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "The English-taught course catalog describes students using and building MATLAB code for structural topology optimization.",
+    "url": "https://www.jbnu.ac.kr/en/academics/curriculum/03.do"
+  },
+  {
+    "title": "MATLAB",
+    "originalTitle": "MATLAB",
+    "university": "Sun Moon University",
+    "topic": "Numerical analysis",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "Course 052351 uses MATLAB scripts to implement root finding, numerical integration and differentiation, and numerical linear algebra.",
+    "url": "https://itedu.sunmoon.ac.kr/itedu/cm/cntnts/cntntsView.do?mi=41201&cntntsId=239415"
+  },
+  {
+    "title": "MATLAB Programming",
+    "originalTitle": "매트랩프로그래밍",
+    "university": "Sangmyung University",
+    "topic": "Programming",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "year": 2025,
+    "evidence": "The curriculum specifies MATLAB programming for engineering calculations.",
+    "url": "https://biotechnology.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBJW0042&year=2025&sust=01690&shtm=1"
+  },
+  {
+    "title": "Physical Model Programming",
+    "originalTitle": "물리모델프로그래밍",
+    "university": "Sangmyung University",
+    "topic": "Modeling",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Curriculum",
+    "year": 2025,
+    "evidence": "The curriculum lists MATLAB and Simulink practice, matrix operations, symbolic mathematics, and numerical analysis.",
+    "url": "https://gscenter.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0054&year=2025&sust=01692&shtm=1"
+  },
+  {
+    "title": "Numerical Methods",
+    "originalTitle": "수치해석",
+    "university": "Sangmyung University",
+    "topic": "Numerical analysis",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "year": 2025,
+    "evidence": "The curriculum specifies MATLAB practice in numerical methods, including roots, optimization, and linear systems.",
+    "url": "https://cart.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBEA0055&year=2025&sust=01692&shtm=2"
+  },
+  {
+    "title": "System Control Programming I",
+    "originalTitle": "시스템 제어 프로그래밍(1)",
+    "university": "Sangmyung University",
+    "topic": "Control systems",
+    "products": [
+      "MATLAB",
+      "Simulink"
+    ],
+    "source": "Curriculum",
+    "year": 2026,
+    "evidence": "Students analyze dynamic response and stability with MATLAB and Simulink simulations.",
+    "url": "https://sse.smu.ac.kr/_custom/smu/_app/curriculum.do?mode=view&sbjtNo=HBUB0023&year=2026&sust=03660&shtm=1"
+  },
+  {
+    "title": "Linear Algebra",
+    "originalTitle": "선형대수",
+    "university": "Sejong University",
+    "topic": "Linear algebra",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "The department catalog describes using MATLAB for visualization and practicing basic commands in labs.",
+    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do"
+  },
+  {
+    "title": "MATLAB Programming",
+    "originalTitle": "MATLAB프로그래밍",
+    "university": "Sejong University",
+    "topic": "Programming",
+    "products": [
+      "MATLAB"
+    ],
+    "source": "Curriculum",
+    "evidence": "The department catalog lists MATLAB programming as a three-credit major elective.",
+    "url": "https://dept.sejong.ac.kr/aiitdpt/intro/curriculum.do"
+  },
+  {
     "title": "MATLAB Fundamentals and Practice",
     "originalTitle": "Matlab이해 및 실습",
     "university": "Incheon National University",
